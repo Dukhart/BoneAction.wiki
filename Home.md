@@ -7,3 +7,4 @@ BoneAction Is a Blender plugin that adds a convenient UI panel to an armatures p
 * Delete actions on the list.
 * Rename a bone on all actions in the tracklist.
 * Rename a bone on all actions with a matching bone name.
+![UI Panel Screen Shot](http://dukhart.ca/wp-content/uploads/2021/01/BoneActionPanel.png)
